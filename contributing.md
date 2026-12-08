@@ -15,7 +15,12 @@ git clone git@github.com:mrmonk12345/ard-database-workbench.git
 cd ard-database-workbench
 git checkout -b <branch-name>
 ```
-
+or
+```bash
+git clone https://github.com/mrmonk12345/ard-database-workbench.git
+cd ard-database-workbench
+git checkout -b <branch-name>
+```
 Review the README and relevant documentation before making changes.
 
 ## Adding Python scripts
